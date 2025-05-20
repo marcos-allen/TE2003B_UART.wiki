@@ -1,4 +1,5 @@
 ## Conexión entre el Arduino y Raspberry
 Se muestra la manera en la que se conecta la raspberry con el arduino
-Para evitarnos problemas con la conecion fisica de los pines Rx y Tx, usaremos la conexión Bluetooth, para ello conectaremos la raspberry al arduino usando el cable USB, Asi como se muestra en la siguiente imagen
-![UART_RASP_ARDUINO](https://github.com/user-attachments/assets/85321158-ce28-48f7-a7a3-ebb89f325a72)
+Se usara conexion serial, dicha conexion se puede realizar utilizando los pines Rx y Tx, pero para evitarnos posibles problemas con la conexión física de estos pines, conectaremos la raspberry al arduino usando el cable USB, Así como se muestra en la siguiente imagen
+
+![OIP](https://github.com/user-attachments/assets/78c94b97-8895-4104-8737-af562e61ede7)
