@@ -1,7 +1,8 @@
-Para poder realizar la transmisión de manera correcta se debe seguir los siguientes codigos.
+Para poder realizar la transmisión de manera correcta se debe seguir los siguientes códigos.
 
-## Codigo en Arduino
-Dentro del setup se habilita la comunicacion seria y se estable la velocidad en baudios del envio de datos, que es de 6600, esta parte del codigo solo ejecutara una vez.
+## Código en Arduino
+---
+Se crea un código en el IDE de Arduino, dentro del **setup()** se habilita la comunicación serial y se estable la velocidad en baudios del envío de datos, que es de 6600, esta parte del código solo ejecutara una vez.
 ```c
 void setup() {
   // open the serial port at 9600 bps:
@@ -9,7 +10,7 @@ void setup() {
 }
 ```
 
-Dentro del loop se usa Serial.println para colocar el mensaje a enviar. Dicho mensaje se envia con un salto de linea, esto con el motivo de que la raspberry detecte este salto de linea. Despues agregamos un retardo de 5 segundos.
+Dentro del **loop()** se usa **Serial.println()** para colocar el mensaje a enviar. Dicho mensaje se envía con un salto de línea, esto con el motivo de que la Raspberry Pi detecte este salto de línea. Después con **delay()** agregamos un retardo de 5 segundos.
 ```c
 void loop() {
   // Mensaje 1
@@ -17,7 +18,7 @@ void loop() {
   delay(5000);
 }
 ```
-Dentro del loop se deben incluir los 7 mensajes a enviar, cabe mencionar que despues de cada mensaje debe haber un retardo de 5 segundos.
+Dentro del **loop()** se deben incluir los 7 mensajes a enviar, cabe mencionar que después de cada mensaje debe haber un retardo de 5 segundos.
 ```c
 void loop() {
 
@@ -44,22 +45,25 @@ void loop() {
   delay(5000);
 }
 ```
-## Codigo en Python
-Se desgloza el codigo para recibir los datos e imprimirlos en pantalla. Primeramnete se debe instalar la libreria pyserial para poder importarla despues.
+## Código en Python
+---
+Se desglosa el código a ejecutarse en la Raspberry Pi para recibir los datos e imprimirlos en terminal. Primeramente, abrimos una terminal e instalamos la librería **pyserial** para poder importarla después.
 ```bash
 pip install pyserial
 ```
-Se importan las librerias a utilizar, que nos permiten usar la comunicacion serial y el tiempo.
+Después se crea un código de Python en donde se importan las librerías a utilizar, que nos permitirá usar la comunicación serial y el tiempo.
 ```python
 import serial 
 import time
 ```
-Abrimos la conexión con el puerto serial USB a una velocidad de 9600 baudios. Este sera el canal de comunicacion entre la raspberry y el arduino. Para posteriormente imprima en terminal el nombre del puerto USB.
+Abrimos la conexión con el puerto serial USB a una velocidad de 9600 baudios. Este será el canal de comunicación entre la Raspberry Pi y el Arduino. Posteriormente, usamos **print()** para imprimir en la terminal el nombre del puerto USB. Cabe recalcar que esto se realizara solo una vez durante la ejecución del programa.
 ```python
 s = serial.Serial('/dev/ttyUSB0', 9600)
 print(s.name)
 ```
-Posterior a eso, entra a un bucle infinito para leer constantemente del  puerto serial. Se usa s.readline() para leer una linea hasta detectar un salto de linea ("\n"), y el decode permite decodificar los datos leidos para que se vean correctamente, es decir si se recibe un salto de linea se interpreta ccomo tal, en ves de "\n". Despues se imprime la linea leida y usamos end="" para elimiar el salto de linea de python ya que el mensaje desde arduino ya incluye un salto de linea, y con esto evitamos duplicar el salto de linea. En casos extremos y que que el programa se salga del buble infinito, se usa s.close() para cerrar la comunicación serial.
+Posteriormente, se crea un bucle infinito para leer constantemente desde el puerto serial. Se utiliza **s.readline()** para leer una línea completa hasta detectar un salto de línea **(\n)**. La función **.decode()** permite decodificar los datos recibidos para que se interpreten correctamente; es decir, si se recibe un salto de línea, se mostrará como tal en lugar de como el texto literal **\n**. 
+Después se imprime la línea leída y usando **print()**, el argumento **end=""** se utiliza para eliminar el salto de línea automático quee Python agrega al imprimir, ya que el mensaje enviado desde Arduino ya incluye un salto de línea. De esta manera, evitamos duplicar el salto de línea. 
+Finalmente, en casos de que el programa se salga del bucle (por ejemplo, por interrupción del usuario), se ejecuta **s.close()** para cerrar correctamente la comunicación serial.
 ```python
 while (True):
 	x = s.readline().decode('utf-8')
