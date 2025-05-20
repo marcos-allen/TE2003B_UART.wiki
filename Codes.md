@@ -1,5 +1,4 @@
-## Envío de datos desde el arduino
-Para el envio de datos se segue el siguiente codigo en arduino
+Para poder realizar la transmisión de manera correcta se debe seguir los siguientes codigos.
 
 ## Codigo en Arduino
 Dentro del setup se habilita la comunicacion seria y se estable la velocidad en baudios del envio de datos, que es de 6600, esta parte del codigo solo ejecutara una vez.
