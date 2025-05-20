@@ -17,7 +17,7 @@ En esta actividad se empleará un **Arduino** como emisor de **7 diferentes mens
 
 ### Evidencia de la actividad
 
-Como evidencia de su actividad, deberá entregar un **reporte** donde se documente:
+Como evidencia de la actividad, se **documenta**:
 
 - La forma en la que conectó cada elemento de la práctica.
 - El código empleado para verificar la funcionalidad de cada uno de los elementos involucrados en la transmisión y recepción de datos.
