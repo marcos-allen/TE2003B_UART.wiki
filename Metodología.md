@@ -3,7 +3,7 @@ La metodología que se usó en este proyecto fue la siguiente:
 
 1. **Preparación del entorno de trabajo:**
    - Se verifica que tanto la Raspberry Pi como el Arduino estuvieran correctamente alimentados y funcionales.
-   - Se instalaron las herramientas necesarias en la Raspberry Pi (por ejemplo, para el uso de Python con `pyserial` ``` pip install pyserial ```).
+   - Se instalaron las herramientas necesarias en la Raspberry Pi (por ejemplo, para el uso de Python con `pyserial` ``` pip install pyserial ```.
 
 2. **Conexión física de los dispositivos:**
    - Se conectó el Arduino a la Raspberry Pi utilizando un cable USB, el cual habilita un puerto serial (UART) virtual.
