@@ -2,7 +2,8 @@
 ### Resultados
 Una vez realizada la conexión y ejecutados los programas correspondientes en el Arduino y la Raspberry Pi, se obtuvieron los siguientes resultados:   
 
-![uart1](https://github.com/user-attachments/assets/b65f7921-c3a0-4ccf-9e31-84abfd91a1a8)
+![uart1](https://github.com/user-attachments/assets/3c85b3e1-ffbf-4cfb-9d5f-fd0e85252a90)
+
 
 
 
