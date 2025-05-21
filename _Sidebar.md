@@ -1,4 +1,4 @@
-### [1. Descripción](Home)
+### [1. Descripción](Descripción)
 ### [2. Metodología](Metodología)
 ### [3. Conexiones](Conexión-de-Hardware)
 ### [4. Códigos empleados](Códigos-empleados)
