@@ -9,15 +9,10 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
 
 - También se requieren comandos de ejecución específicos para verificar la conexión del dispositivo UART y correr el script de recepción:
    - Para Verificar dispositivo UART conectado por USB: 
-     - ```bash
-$ dmesg | grep tty
-```
+     ```bash $ dmesg | grep tty ```
 
-
-```
-# Ejecutar script en Python 
-$ python3 python uart.py
-```
+   - Para Ejecutar script en Python: 
+     ```$ python3 python uart.py ```
 
 - Se necesita acceso a la terminal donde se ejecutará el programa
 
