@@ -1,3 +1,4 @@
+## Diseño de la solución propuesta
 ---
 La metodología que se usó en este proyecto fue la siguiente:
 
@@ -24,9 +25,9 @@ La metodología que se usó en este proyecto fue la siguiente:
 5. **Verificación de la comunicación:**
    - Se monitoreará la salida en la terminal de la Raspberry Pi para confirmar que los 7 mensajes se recibieran correctamente. 
 
----
 
 ## Entradas y Salidas
+---
 ### I/O en Arduino UNO
 - **Salida**
    - Salida digital: Mensajes enviados a través de la comunicación serial
