@@ -1,20 +1,20 @@
 ---
-
+### Resultados
 Una vez realizada la conexión y ejecutados los programas correspondientes en el Arduino y la Raspberry Pi, se obtuvieron los siguientes resultados:   
 
-![UART_RASP_ARDUINO](https://github.com/user-attachments/assets/fb06abe3-d435-4d02-873b-bd1630a856af))
+![UART_RASP_ARDUINO](https://github.com/user-attachments/assets/fb06abe3-d435-4d02-873b-bd1630a856af)
 
 ### Mensajes recibidos correctamente
 
 Como se observa los 7 mensajes enviados desde el Arduino fueron recibidos de forma satisfactoria en la Raspberry Pi a través del puerto UART. A continuación se muestra un ejemplo de la salida en pantalla:
 
-Mensaje 1: Hola mundo
-Mensaje 2: Equipo 4
-Mensaje 3: Tania
-Mensaje 4: Jose
-Mensaje 5: Marcos
-Mensaje 6: Reto Mbot
-Mensaje 7: Utimo mensaje
+Mensaje 1: Hola mundo <br>
+Mensaje 2: Equipo 4 <br>
+Mensaje 3: Tania <br>
+Mensaje 4: Jose <br>
+Mensaje 5: Marcos <br>
+Mensaje 6: Reto Mbot <br>
+Mensaje 7: Utimo mensaje <br>
 
 ### Análisis del comportamiento
 
