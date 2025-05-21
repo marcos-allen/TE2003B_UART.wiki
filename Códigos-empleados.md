@@ -61,9 +61,9 @@ Abrimos la conexión con el puerto serial USB a una velocidad de 9600 baudios. E
 s = serial.Serial('/dev/ttyUSB0', 9600)
 print(s.name)
 ```
-Posteriormente, se crea un bucle infinito para leer constantemente desde el puerto serial. Se utiliza `s.readline()` para leer una línea completa hasta detectar un salto de línea `(\n)`. La función `.decode()` permite decodificar los datos recibidos para que se interpreten correctamente; es decir, si se recibe un salto de línea, se mostrará como tal en lugar de como el texto literal (ejemplo: "Hola Mundo \n". 
+Posteriormente, se crea un bucle infinito para leer constantemente desde el puerto serial. Se utiliza `x = s.readline()` para leer una línea completa hasta detectar un salto de línea `(\n)`. La función `.decode()` permite decodificar los datos recibidos para que se interpreten correctamente; es decir, si se recibe un salto de línea, se mostrará como tal (un salto de línea) en lugar de como el texto literal (" ... \n"). 
 Después se imprime la línea leída usando `print(x, end="")`, el argumento `end=""` se utiliza para eliminar el salto de línea automático que Python agrega al imprimir, ya que el mensaje enviado desde Arduino ya incluye un salto de línea. De esta manera, evitamos duplicar el salto de línea. 
-Finalmente, en casos de que el programa se salga del bucle (por ejemplo, por interrupción del usuario), se ejecuta `s.close()` para cerrar correctamente la comunicación serial.
+Finalmente, se agregó `s.close()`, el cual permite cerrar la comunicación serial una vez que se salga de bucle. Sin embargo, debido a las condiciones del entorno y al propósito del programa (lectura indefinida de los datos), se espera que el bucle nunca se rompa, por lo que esta línea nunca se ejecutara en una operación normal del programa.
 ```python
 while (True):
 	x = s.readline().decode('utf-8')
