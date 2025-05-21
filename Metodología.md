@@ -58,7 +58,7 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
      ```bash $ dmesg | grep tty ```
    - Para Ejecutar script en Python: 
 
-     ```$ python3 python uart.py ```
+     ```$ python uart.py ```
 - Se necesita acceso a la terminal donde se ejecutará el programa.
 
 ### Especificaciones del sistema
