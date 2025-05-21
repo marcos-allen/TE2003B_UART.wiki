@@ -5,7 +5,8 @@
 Las condiciones de operación del experimento son aquellas que se necesitan para operar y ejecutar de manera correcta el programa realizado. Estas son las siguientes:
 
 - Se debe tener instaladas las herramientas necesarias para la ejecución del código en ambos dispositivos (Arduino y Raspberry Pi)
-- En la Raspberry Pi, se debe contar con el paquete `pyserial` para la recepción de datos vía UART[^1]
+- En la Raspberry Pi, se debe contar con el paquete `pyserial` para la recepción de datos vía UARTH <sub>1</sub>O
+
 - También se requieren comandos de ejecución específicos para verificar la conexión del dispositivo UART y correr el script de recepción:
 
 # Verificar dispositivo UART conectado por USB
@@ -33,4 +34,4 @@ $ dmesg | grep tty
 - Código (sketch) en Arduino listo para cargar que envía 7 mensajes secuenciales 
 - Cable USB A a USB B para comunicación UART  
 
-[^1] `pyserial` es una librería de Python que permite establecer comunicación serial UART entre la computadora o Raspberry Pi y dispositivos externos como microcontroladores. Facilita la apertura, lectura y escritura en puertos seriales (/dev/tty* en Linux), lo que permite recibir o enviar datos fácilmente a través de scripts en Python, sin necesidad de programación de bajo nivel
+H<sub>1</sub>O `pyserial` es una librería de Python que permite establecer comunicación serial UART entre la computadora o Raspberry Pi y dispositivos externos como microcontroladores. Facilita la apertura, lectura y escritura en puertos seriales (/dev/tty* en Linux), lo que permite recibir o enviar datos fácilmente a través de scripts en Python, sin necesidad de programación de bajo nivel
