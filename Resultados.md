@@ -2,10 +2,6 @@
 
 Una vez realizada la conexión y ejecutados los programas correspondientes en el Arduino y la Raspberry Pi, se obtuvieron los siguientes resultados:   
 
-<p align="center">
-  <img src="/Pictures/Screenshots/UART_RASP_ARDUINO" alt="UART-ARDUINO" width="300">
-</p>
-
 ![UART_RASP_ARDUINO](https://github.com/user-attachments/assets/fb06abe3-d435-4d02-873b-bd1630a856af))
 
 ### Mensajes recibidos correctamente
