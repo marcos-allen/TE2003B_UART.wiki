@@ -1,6 +1,6 @@
 ### [1. Descripción](Descripción)
 ### [2. Metodología](Metodología)
-### [3. Conexiones](Conexión-de-Hardware)
+### [3. Conexión de Hardware](Conexión-de-Hardware)
 ### [4. Códigos empleados](Códigos-empleados)
 ### [5. Resultados](Resultados)
 ### [6. Conclusión](Conclusión)
