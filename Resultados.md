@@ -2,7 +2,7 @@
 ### Resultados
 Una vez realizada la conexión y ejecutados los programas correspondientes en el Arduino y la Raspberry Pi, se obtuvieron los siguientes resultados:   
 
-![UART_RASP_ARDUINO](https://github.com/user-attachments/assets/fb06abe3-d435-4d02-873b-bd1630a856af)
+![UARTRASP](https://github.com/user-attachments/assets/dd95cfd8-2c7f-45b4-8614-16ddcf45c437)
 
 ### Mensajes recibidos correctamente
 
