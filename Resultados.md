@@ -1,6 +1,6 @@
 ---
 ### Resultados
-Una vez realizada la conexión, se abre una terminal en la Raspberry, nos movemos a la carpeta donde se encuentra nuestro programa en Python y lo ejecutamos en terminal con `python3 python uart.py`. 
+Una vez realizada la conexión, se abre una terminal en la Raspberry, nos movemos a la carpeta donde se encuentra nuestro programa en Python y lo ejecutamos en terminal con `python uart.py`. 
 
 Una vez ejecutados los programas correspondientes en el Arduino y la Raspberry Pi, se obtuvieron los siguientes resultados:   
 
