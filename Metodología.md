@@ -36,7 +36,7 @@ La metodología que se usó en este proyecto fue la siguiente:
 
 ### I/O en Raspberry Pi
 - **Entradas**
-   - Entrada digital: Mensajes recibidos del Arduino UNO.
+  - Entrada digital: Mensajes recibidos del Arduino UNO.
 
 - **Salidas**
    - Salida de software: Texto mostrado en terminal para interactuar con el usuario.
