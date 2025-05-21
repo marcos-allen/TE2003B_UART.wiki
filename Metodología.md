@@ -27,7 +27,6 @@ La metodología que se usó en este proyecto fue la siguiente:
 ---
 
 ## Entradas y Salidas
-
 # Entradas
 
 - **Código cargado en el Arduino:**
