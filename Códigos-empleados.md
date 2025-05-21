@@ -10,7 +10,7 @@ void setup() {
 }
 ```
 
-Dentro del **loop()** se usa `Serial.println()` para colocar el mensaje a enviar. Dicho mensaje se envía con un salto de línea, esto con el motivo de que la Raspberry Pi detecte este salto de línea. Después con `delay()` agregamos un retardo de 5 segundos (5000 ms).
+Dentro del `loop()` se usa `Serial.println()` para colocar el mensaje a enviar. Dicho mensaje se envía con un salto de línea, esto con el motivo de que la Raspberry Pi detecte este salto de línea. Después con `delay()` agregamos un retardo de 5 segundos (5000 ms).
 ```c
 void loop() {
   // Mensaje 1
