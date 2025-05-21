@@ -40,7 +40,7 @@ _Mensaje 7_: Utimo mensaje <br>
 Podemos ver que la transmisión de datos fue correcta, sin embargo se consideraron posibles fuentes de error que podrían afectar la recepción, a continuación se muestran los siguientes:
 
 - **Errores de sincronización UART:** si los baudios (baud rate)entre el emisor y receptor no coinciden, se generan errores de carácter ilegible (no sucedió en esta práctica, pero se contempló).
-- **Ruido en la línea de transmisión:** Puede haber errores por interferencia en la intercomunicación, en este caso no se observaron errores provocados por interferencia, ya que se utilizó comunicación por USB con blindaje.
+- **Ruido en la línea de transmisión:** Puede haber errores por interferencia en la intercomunicación, en este caso no se observaron errores provocados por interferencia, ya que se utilizó comunicación por USB.
 - **Errores en el cableado:** se validó con pruebas individuales antes de la transmisión completa.
 
 ---
