@@ -1,6 +1,8 @@
 ---
 ### Resultados
-Una vez realizada la conexión y ejecutados los programas correspondientes en el Arduino y la Raspberry Pi, se obtuvieron los siguientes resultados:   
+Una vez realizada la conexión, se abre una terminal, nos movemos a la carpeta donde se encuentra nuestro programa en Python y lo ejecutamos en terminal con `python3 python uart.py`. 
+
+Una vez ejecutados los programas correspondientes en el Arduino y la Raspberry Pi, se obtuvieron los siguientes resultados:   
 
 ![uart1](https://github.com/user-attachments/assets/3c85b3e1-ffbf-4cfb-9d5f-fd0e85252a90)
 
