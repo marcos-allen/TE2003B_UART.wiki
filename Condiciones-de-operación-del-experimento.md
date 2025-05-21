@@ -8,10 +8,8 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
 - En la Raspberry Pi, se debe contar con el paquete `pyserial`<sub>1</sub> para la recepción de datos vía UART
 
 - También se requieren comandos de ejecución específicos para verificar la conexión del dispositivo UART y correr el script de recepción:
-
-
-```bash
-# Verificar dispositivo UART conectado por USB
+   - Para Verificar dispositivo UART conectado por USB: 
+     - ```bash
 $ dmesg | grep tty
 ```
 
