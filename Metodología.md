@@ -22,7 +22,7 @@ La metodología que se usó en este proyecto fue la siguiente:
    - Se imprimieron los mensajes en la terminal una vez finalizada la transmisión
 
 5. **Verificación de la comunicación:**
-   - Se monitoreó la salida en la terminal de la Raspberry para confirmar que los 7 mensajes se recibieran correctamente 
+   - Se monitoreó la salida en la terminal de la Raspberry para confirmar que los 7 mensajes se recibieran correctamente. 
 
 ---
 
