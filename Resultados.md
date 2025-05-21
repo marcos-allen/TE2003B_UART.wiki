@@ -8,13 +8,13 @@ Una vez realizada la conexión y ejecutados los programas correspondientes en el
 
 Como se observa los 7 mensajes enviados desde el Arduino fueron recibidos de forma satisfactoria en la Raspberry Pi a través del puerto UART. A continuación se muestra un ejemplo de la salida en pantalla:
 
-Mensaje 1: Hola mundo <br>
-Mensaje 2: Equipo 4 <br>
-Mensaje 3: Tania <br>
-Mensaje 4: Jose <br>
-Mensaje 5: Marcos <br>
-Mensaje 6: Reto Mbot <br>
-Mensaje 7: Utimo mensaje <br>
+_Mensaje 1_: Hola mundo <br>
+_Mensaje 2_: Equipo 4 <br>
+_Mensaje 3_: Tania <br>
+_Mensaje 4_: Jose <br>
+_Mensaje 5_: Marcos <br>
+_Mensaje 6_: Reto Mbot <br>
+_Mensaje 7_: Utimo mensaje <br>
 
 ### Análisis del comportamiento
 
