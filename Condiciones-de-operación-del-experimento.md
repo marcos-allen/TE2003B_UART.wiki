@@ -11,6 +11,7 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
 ```bash
 # Verificar dispositivo UART conectado por USB
 $ dmesg | grep tty
+```
 
 # Ejecutar script en Python 
 $ python3 python uart.py
