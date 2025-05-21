@@ -1,5 +1,5 @@
 ### 1. [Home](Home)
 ### 2. [Metodología](Metodología)
 ### 3. [Conexión](Conexión)
-### 4. [Codes](Codes)
+### 4. [Códigos](Códigos)
 ### 5. [Resultados](Resultados)
