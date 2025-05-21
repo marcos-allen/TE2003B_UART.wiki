@@ -8,13 +8,13 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
 - En la Raspberry Pi, se debe contar con el paquete `pyserial` para la recepción de datos vía UART[^1]
 - También se requieren comandos de ejecución específicos para verificar la conexión del dispositivo UART y correr el script de recepción:
 
-```bash
 # Verificar dispositivo UART conectado por USB
+```bash
 $ dmesg | grep tty
 ```
 
 # Ejecutar script en Python 
-$ python3 python uart.py
+```$ python3 python uart.py```
 
 - Se necesita acceso a la terminal donde se ejecutará el programa
 
@@ -30,7 +30,7 @@ $ python3 python uart.py
 ### Requisitos en el Arduino (emisor)
 
 - IDE de Arduino instalado
-z- Código (sketch) en Arduino listo para cargar que envía 7 mensajes secuenciales 
+- Código (sketch) en Arduino listo para cargar que envía 7 mensajes secuenciales 
 - Cable USB A a USB B para comunicación UART  
 
 [^1] `pyserial` es una librería de Python que permite establecer comunicación serial UART entre la computadora o Raspberry Pi y dispositivos externos como microcontroladores. Facilita la apertura, lectura y escritura en puertos seriales (/dev/tty* en Linux), lo que permite recibir o enviar datos fácilmente a través de scripts en Python, sin necesidad de programación de bajo nivel
