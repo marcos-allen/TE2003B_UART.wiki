@@ -25,4 +25,28 @@ La metodología que se usó en este proyecto fue la siguiente:
    - Se monitoreó la salida en la terminal de la Raspberry para confirmar que los 7 mensajes se recibieran correctamente. 
 
 ---
+## Entradas y Salidas
+
+### Entradas
+
+- **Código cargado en el Arduino:**
+  - Programa que envía 7 mensajes secuenciales.
+
+- **Conexión física del Arduino - Raspberry:**
+  - Cable USB conectado del Arduino a la Raspberry Pi, actuando como UART.
+
+- **Script en Python en la Raspberry Pi:**
+  - Programa que abre el puerto serial, lee los datos y los muestra por terminal.
+---
+
+### Salidas
+
+- **Mensajes enviados por el Arduino:**
+  - Ej: `"Mensaje 1"`, `"Mensaje 2"`, ..., `"Mensaje 7"`.
+
+- **Mensajes recibidos en la Raspberry Pi:**
+  - Texto mostrado en la terminal de la Raspberry.
+
+- **Visualización:**
+  - Visualización de los mensajes recibidos en orden, sin errores de transmisión.
 
