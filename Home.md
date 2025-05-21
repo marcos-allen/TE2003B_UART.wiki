@@ -22,3 +22,11 @@ Como evidencia de la actividad, se **documenta** a continuación:
 - La forma en la que conectó cada elemento de la práctica.
 - El código empleado para verificar la funcionalidad de cada uno de los elementos involucrados en la transmisión y recepción de datos.
 - La respuesta del sistema.
+---
+### Descripción
+En esta actividad se implementará una comunicación UART entre un Arduino y una Raspberry Pi 4, con el objetivo de enviar y recibir mensajes a través de una interfaz serial. El Arduino funcionará como emisor, transmitiendo 7 mensajes secuenciales mediante `Serial.println()`, mientras que la Raspberry actuará como receptor, mostrando los mensajes recibidos en su terminal usando un script en Python
+
+Las herramientas empleadas incluyen el IDE de Arduino para programar la placa, un cable USB para la comunicación UART, y Python 3 en la Raspberry Pi junto con la librería `pyserial`.
+
+Por otro lado para garantizar la validez de los resultados, se documentará el **proceso de conexión**, el **código** usado en ambos dispositivos, y se verificará en los **resultados** que todos los mensajes se reciban correctamente y en orden. Además, las **condiciones del sistema**, como el sistema operativo, arquitectura y versiones utilizadas, se especificarán para asegurar la reproducibilidad del experimento
+
