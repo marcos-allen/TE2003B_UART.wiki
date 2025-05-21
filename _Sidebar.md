@@ -1,4 +1,4 @@
-### 1. [Home](Home)
+### 1. [Descripción](Home)
 ### 2. [Metodología](Metodología)
 ### 3. [Conexión](Conexión)
 ### 4. [Códigos empleados](Códigos-empleados)
