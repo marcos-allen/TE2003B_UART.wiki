@@ -12,6 +12,7 @@ En esta actividad se implementará una comunicación UART entre un Arduino y una
 Las herramientas empleadas incluyen el IDE de Arduino para programar la placa, un cable USB para la comunicación UART, y Python 3 en la Raspberry Pi junto con la librería `pyserial`.
 
 Por otro lado para garantizar la validez de los resultados, se documentará el **proceso de conexión**, el **código** usado en ambos dispositivos, y se verificará en los **resultados** que todos los mensajes se reciban correctamente y en orden. Además, las **condiciones del sistema**, como el sistema operativo, arquitectura y versiones utilizadas, se especificarán para asegurar la reproducibilidad del experimento
+
 ---
 
 A continuación se analizará la forma en la que funciona el puerto **UART** dentro de la **Raspberry Pi**.
