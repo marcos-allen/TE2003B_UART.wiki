@@ -5,7 +5,7 @@
 Las condiciones de operación del experimento son aquellas que se necesitan para operar y ejecutar de manera correcta el programa realizado. Estas son las siguientes:
 
 - Se debe tener instaladas las herramientas necesarias para la ejecución del código en ambos dispositivos (Arduino y Raspberry Pi)
-- En la Raspberry Pi, se debe contar con el paquete `pyserial` para la recepción de datos vía UART<sub>1</sub>
+- En la Raspberry Pi, se debe contar con el paquete `pyserial`<sub>1</sub> para la recepción de datos vía UART
 
 - También se requieren comandos de ejecución específicos para verificar la conexión del dispositivo UART y correr el script de recepción:
 
@@ -16,7 +16,8 @@ $ dmesg | grep tty
 ```
 
 
-```# Ejecutar script en Python 
+```
+# Ejecutar script en Python 
 $ python3 python uart.py
 ```
 
