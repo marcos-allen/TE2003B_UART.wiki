@@ -2,7 +2,7 @@ Para poder realizar la transmisión de manera correcta se debe seguir los siguie
 
 ## Código en Arduino
 ---
-Se crea un código en el IDE de Arduino, dentro del `setup()` se habilita la comunicación serial y se estable la velocidad en baudios del envío de datos, que es de 6600, esta parte del código solo ejecutara una vez
+Se crea un código en el IDE de Arduino, dentro del `setup()` se habilita la comunicación serial y se estable la velocidad en baudios del envío de datos, que es de 9600, esta parte del código solo ejecutara una vez
 ```c
 void setup() {
   // open the serial port at 9600 bps:
