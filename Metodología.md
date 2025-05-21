@@ -27,7 +27,7 @@ La metodología que se usó en este proyecto fue la siguiente:
 ---
 ## Entradas y Salidas
 
-### Entradas
+# Entradas
 
 - **Código cargado en el Arduino:**
   - Programa que envía 7 mensajes secuenciales.
@@ -37,9 +37,8 @@ La metodología que se usó en este proyecto fue la siguiente:
 
 - **Script en Python en la Raspberry Pi:**
   - Programa que abre el puerto serial, lee los datos y los muestra por terminal.
----
 
-### Salidas
+# Salidas
 
 - **Mensajes enviados por el Arduino:**
   - Ej: `"Mensaje 1"`, `"Mensaje 2"`, ..., `"Mensaje 7"`.
