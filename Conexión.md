@@ -3,7 +3,7 @@
 Para la actividad se utilizaron los siguientes materiales:
 * Arduino Uno
 * Raspberry Pi
-*Cable USB-A a USB-B
+* Cable USB-A a USB-B
 
 Para lograr la comunicación entre la Raspberry Pi y el Arduino UNO se utilizará transmisión serial. Esta conexión se puede realizar utilizando los pines Rx y Tx; sin embargo, para evitar posibles problemas con la conexión física de estos pines, conectaremos la Raspberry Pi al Arduino UNO utilizando el cable USB, así como se muestra en la siguiente imagen.
 
